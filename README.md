@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WGCA-CDZS
 
 This is the official implementation of **"Wavelength-Grounded Class-Conditional Alignment for Cross-Domain Zero-Shot Hyperspectral Image Classification"**.
@@ -149,3 +150,6 @@ WGCA-CDZS/
 ## 🔁 Reproducibility
 
 The reported results were produced with PyTorch 2.6.0 and CUDA 12.4. The preflight check warns if another PyTorch version is installed, because attention kernels can differ between versions. Training on a GPU is not bit-for-bit deterministic, so a new run gives close but not identical numbers.
+=======
+# WGCA-CDZS
+>>>>>>> origin/main
